@@ -1,0 +1,10 @@
+.gradle/
+build/
+.idea/
+*.iml
+.kotlin/
+# Machine-specific SDK path
+local.properties
+# Speech model is downloaded by the build (see app/build.gradle.kts)
+app/src/main/assets/model-en-us/
+hs_err_pid*.log
